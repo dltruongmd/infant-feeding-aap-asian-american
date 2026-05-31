@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infant Feeding Guide · AAP 2020 · Asian American · 1–12 Months</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:       #F5F3EE;
+  --surface:  #FFFFFF;
+  --ink:      #1C1F1A;
+  --mid:      #4A4F46;
+  --soft:     #7A7F74;
+  --rule:     rgba(28,31,26,0.1);
+
+  --green:    #2A6B4A;
+  --green-l:  #E2F0E9;
+  --green-m:  #8CC5A8;
+
+  --gold:     #8A6520;
+  --gold-l:   #F5EDD5;
+  --gold-m:   #D4A84A;
+
+  --rust:     #8A3020;
+  --rust-l:   #F5E0DB;
+  --rust-m:   #C87860;
+
+  --blue:     #204878;
+  --blue-l:   #DBE7F5;
+  --blue-m:   #6899C8;
+
+  --plum:     #5A2878;
+  --plum-l:   #EDE0F5;
+  --plum-m:   #A878C8;
+
+  --teal:     #1A5A60;
+  --teal-l:   #DAF0F2;
+  --teal-m:   #60B0B8;
+}
+
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'IBM Plex Sans',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:14px;}
+
+/* ── HERO ── */
+.hero{
+  background: #1C1F1A;
+  padding:60px 48px 68px;
+  position:relative;
+  overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;top:0;right:0;
+  width:420px;height:100%;
+  background:linear-gradient(135deg,transparent 40%,rgba(42,107,74,0.15) 100%);
+  pointer-events:none;
+}
+.hero-top{display:flex;align-items:center;gap:14px;margin-bottom:26px;flex-wrap:wrap;}
+.aap-badge{
+  background:rgba(212,168,74,0.15);
+  border:1px solid rgba(212,168,74,0.35);
+  color:#D4A84A;
+  font-size:10px;letter-spacing:2px;text-transform:uppercase;
+  padding:5px 14px;border-radius:2px;font-weight:600;
+}
+.source-badge{
+  background:rgba(255,255,255,0.07);
+  border:1px solid rgba(255,255,255,0.12);
+  color:rgba(255,255,255,0.5);
+  font-size:10px;letter-spacing:1.5px;text-transform:uppercase;
+  padding:5px 14px;border-radius:2px;font-weight:400;
+}
+.hero h1{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(26px,5vw,44px);
+  color:#FFF;line-height:1.12;
+  margin-bottom:8px;
+}
+.hero h1 em{color:#8CC5A8;font-style:normal;}
+.hero-sub{
+  font-size:13px;color:rgba(255,255,255,0.5);
+  font-weight:300;max-width:580px;line-height:1.75;
+  margin-bottom:32px;
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:28px;}
+.stat{text-align:center;}
+.stat-num{
+  font-family:'Libre Baskerville',serif;
+  font-size:22px;color:#D4A84A;font-weight:700;
+}
+.stat-lbl{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.4);}
+
+/* ── WRAP ── */
+.wrap{max-width:940px;margin:0 auto;padding:0 24px 72px;}
+
+/* ── SEC HEAD ── */
+.sec-head{
+  display:flex;align-items:center;gap:14px;
+  margin:52px 0 24px;
+}
+.sec-head .r{flex:1;height:1px;background:var(--rule);}
+.sec-head span{
+  font-size:10px;letter-spacing:2.5px;text-transform:uppercase;
+  color:var(--soft);font-weight:500;white-space:nowrap;
+}
+
+/* ── PHASE CARDS ── */
+.phases{display:grid;gap:16px;}
+
+.phase{
+  background:var(--surface);
+  border-radius:3px;
+  overflow:hidden;
+  display:grid;
+  grid-template-columns:168px 1fr;
+  box-shadow:0 2px 14px rgba(28,31,26,0.07),0 0 0 1px rgba(28,31,26,0.05);
+  transition:box-shadow .2s,transform .2s;
+}
+.phase:hover{
+  box-shadow:0 6px 28px rgba(28,31,26,0.13),0 0 0 1px rgba(28,31,26,0.07);
+  transform:translateY(-2px);
+}
+
+.pside{
+  padding:28px 18px;
+  display:flex;flex-direction:column;
+  justify-content:center;align-items:flex-start;gap:8px;
+}
+.p1 .pside{background:linear-gradient(160deg,#0E2E1E,#2A6B4A);}
+.p2 .pside{background:linear-gradient(160deg,#0E1E2E,#204878);}
+.p3 .pside{background:linear-gradient(160deg,#2E1A08,#8A6520);}
+.p4 .pside{background:linear-gradient(160deg,#2E1408,#8A3020);}
+.p5 .pside{background:linear-gradient(160deg,#1A0E2E,#5A2878);}
+.p6 .pside{background:linear-gradient(160deg,#081E20,#1A5A60);}
+
+.pnum{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.4);font-weight:500;}
+.page{
+  font-family:'Libre Baskerville',serif;
+  font-size:20px;font-weight:700;color:#FFF;line-height:1.1;
+}
+.ptag{
+  font-size:9px;font-weight:600;letter-spacing:1px;text-transform:uppercase;
+  color:rgba(255,255,255,0.55);
+  background:rgba(255,255,255,0.1);
+  padding:3px 9px;border-radius:2px;margin-top:4px;
+}
+
+.pbody{padding:24px 26px 24px 22px;}
+.pbody h3{
+  font-family:'Libre Baskerville',serif;
+  font-size:15.5px;font-weight:700;color:var(--ink);
+  margin-bottom:14px;padding-bottom:10px;
+  border-bottom:1px solid var(--rule);
+}
+
+/* rows */
+.row{display:flex;align-items:flex-start;gap:9px;margin-bottom:9px;}
+.tag{
+  font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+  padding:3px 8px;border-radius:2px;
+  flex-shrink:0;margin-top:2px;white-space:nowrap;
+}
+.tg{background:var(--green-l);color:var(--green);}
+.tb{background:var(--blue-l);color:var(--blue);}
+.ta{background:var(--gold-l);color:var(--gold);}
+.tr{background:var(--rust-l);color:var(--rust);}
+.tp{background:var(--plum-l);color:var(--plum);}
+.tt{background:var(--teal-l);color:var(--teal);}
+
+.rt{font-size:13px;color:var(--mid);line-height:1.62;}
+.rt strong{color:var(--ink);font-weight:600;}
+.rt em{color:var(--green);font-style:normal;font-weight:500;}
+
+hr.d{border:none;border-top:1px dashed rgba(28,31,26,0.1);margin:12px 0;}
+
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;}
+.chip{
+  font-size:11px;padding:3px 10px;border-radius:2px;
+  border:1px solid;font-weight:400;line-height:1.45;
+}
+.cg{background:#EEF7F2;border-color:#8CC5A8;color:var(--green);}
+.ca{background:#FBF5E2;border-color:#D4A84A;color:var(--gold);}
+.ct{background:#E0F4F6;border-color:#60B0B8;color:var(--teal);}
+.cp{background:#F2E8FB;border-color:#A878C8;color:var(--plum);}
+
+/* callout */
+.callout{
+  border-left:3px solid var(--gold-m);
+  background:var(--gold-l);
+  border-radius:0 3px 3px 0;
+  padding:13px 16px;margin-top:12px;
+}
+.callout.aap{border-color:var(--blue-m);background:var(--blue-l);}
+.callout.warn{border-color:var(--rust-m);background:var(--rust-l);}
+.callout.teal{border-color:var(--teal-m);background:var(--teal-l);}
+.callout .ctitle{
+  font-size:9.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
+  margin-bottom:6px;
+}
+.callout.aap .ctitle{color:var(--blue);}
+.callout      .ctitle{color:var(--gold);}
+.callout.warn .ctitle{color:var(--rust);}
+.callout.teal .ctitle{color:var(--teal);}
+.callout p,.callout li{font-size:12.5px;line-height:1.65;}
+.callout p{color:#5A4A18;}
+.callout.aap p,.callout.aap li{color:#18304A;}
+.callout.warn p,.callout.warn li{color:#5A2018;}
+.callout.teal p,.callout.teal li{color:#0A3438;}
+.callout ul{padding-left:14px;}
+.callout li{margin-bottom:3px;}
+
+/* ── NUTRIENT TABLE ── */
+.nt-wrap{
+  background:var(--surface);
+  border-radius:3px;
+  overflow:hidden;
+  box-shadow:0 2px 14px rgba(28,31,26,0.07),0 0 0 1px rgba(28,31,26,0.05);
+}
+.nt-wrap table{width:100%;border-collapse:collapse;}
+.nt-wrap thead tr{background:#1C1F1A;}
+.nt-wrap thead th{
+  padding:12px 14px;text-align:left;
+  font-size:9.5px;letter-spacing:1.8px;text-transform:uppercase;
+  color:rgba(255,255,255,0.55);font-weight:500;
+}
+.nt-wrap tbody tr{border-bottom:1px solid rgba(28,31,26,0.05);}
+.nt-wrap tbody tr:last-child{border-bottom:none;}
+.nt-wrap tbody tr:hover{background:rgba(28,31,26,0.02);}
+.nt-wrap tbody td{
+  padding:11px 14px;font-size:12.5px;color:var(--mid);vertical-align:top;
+}
+.nt-wrap tbody td:first-child{font-weight:600;color:var(--ink);font-size:13px;}
+.nt-wrap tbody td:nth-child(2){font-weight:500;}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:7px;vertical-align:middle;margin-top:-2px;}
+
+/* ── DRI TABLE ── */
+.dri-wrap{
+  background:var(--surface);
+  border-radius:3px;
+  overflow:auto;
+  box-shadow:0 2px 14px rgba(28,31,26,0.07),0 0 0 1px rgba(28,31,26,0.05);
+}
+.dri-wrap table{width:100%;border-collapse:collapse;min-width:560px;}
+.dri-wrap thead tr{background:#1C1F1A;}
+.dri-wrap thead th{
+  padding:11px 12px;text-align:left;
+  font-size:9px;letter-spacing:1.5px;text-transform:uppercase;
+  color:rgba(255,255,255,0.55);font-weight:500;
+}
+.dri-wrap tbody tr{border-bottom:1px solid rgba(28,31,26,0.06);}
+.dri-wrap tbody tr:hover{background:rgba(28,31,26,0.02);}
+.dri-wrap tbody td{padding:10px 12px;font-size:12px;color:var(--mid);vertical-align:middle;}
+.dri-wrap tbody td:first-child{font-weight:600;color:var(--ink);}
+.dri-wrap tfoot tr{background:#F5F3EE;}
+.dri-wrap tfoot td{padding:10px 12px;font-size:11px;color:var(--soft);font-style:italic;}
+
+/* ── 10 PRINCIPLES ── */
+.principles{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.principle{
+  background:var(--surface);
+  border-radius:3px;padding:20px 18px;
+  box-shadow:0 2px 12px rgba(28,31,26,0.06),0 0 0 1px rgba(28,31,26,0.05);
+  display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;
+}
+.p-num{
+  width:40px;height:40px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Libre Baskerville',serif;font-size:16px;font-weight:700;color:#FFF;
+  flex-shrink:0;
+}
+.p-num.g{background:var(--green);}
+.p-num.b{background:var(--blue);}
+.p-num.a{background:var(--gold);}
+.p-num.r{background:var(--rust);}
+.p-num.p{background:var(--plum);}
+.p-num.t{background:var(--teal);}
+
+.p-title{font-size:12px;font-weight:600;color:var(--ink);margin-bottom:5px;line-height:1.35;}
+.p-text{font-size:11.5px;color:var(--mid);line-height:1.6;}
+
+/* ── 4-COL NOTES ── */
+.notes4{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.note{
+  background:var(--surface);
+  border-radius:3px;padding:20px 18px;
+  box-shadow:0 2px 12px rgba(28,31,26,0.06),0 0 0 1px rgba(28,31,26,0.05);
+}
+.note.ng{border-top:3px solid var(--green);}
+.note.nb{border-top:3px solid var(--blue);}
+.note.na{border-top:3px solid var(--gold-m);}
+.note.nr{border-top:3px solid var(--rust);}
+.note.np{border-top:3px solid var(--plum);}
+.note.nt{border-top:3px solid var(--teal);}
+
+.note-head{
+  font-size:11.5px;font-weight:700;
+  margin-bottom:12px;display:flex;align-items:center;gap:7px;
+}
+.note.ng .note-head{color:var(--green);}
+.note.nb .note-head{color:var(--blue);}
+.note.na .note-head{color:var(--gold);}
+.note.nr .note-head{color:var(--rust);}
+.note.np .note-head{color:var(--plum);}
+.note.nt .note-head{color:var(--teal);}
+
+.note ul{list-style:none;display:flex;flex-direction:column;gap:7px;}
+.note li{font-size:12px;color:var(--mid);padding-left:13px;position:relative;line-height:1.55;}
+.note li::before{content:'';position:absolute;left:0;top:7px;width:5px;height:5px;border-radius:50%;}
+.note.ng li::before{background:var(--green);}
+.note.nb li::before{background:var(--blue);}
+.note.na li::before{background:var(--gold-m);}
+.note.nr li::before{background:var(--rust);}
+.note.np li::before{background:var(--plum);}
+.note.nt li::before{background:var(--teal);}
+
+/* ── FOOTER ── */
+.footer{
+  background:#1C1F1A;padding:36px 48px;
+}
+.footer-inner{max-width:940px;margin:0 auto;}
+.footer-top{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-bottom:20px;padding-bottom:20px;
+  border-bottom:1px solid rgba(255,255,255,0.08);
+  flex-wrap:wrap;gap:12px;
+}
+.footer-brand{
+  font-family:'Libre Baskerville',serif;
+  font-size:14px;color:rgba(255,255,255,0.7);
+}
+.footer-year{
+  font-size:10px;letter-spacing:2px;text-transform:uppercase;
+  color:rgba(255,255,255,0.3);
+}
+.footer-refs{font-size:11.5px;color:rgba(255,255,255,0.35);line-height:1.8;}
+.footer-refs strong{color:rgba(255,255,255,0.55);}
+
+/* ── ANIM ── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px);}to{opacity:1;transform:none;}}
+.phase{animation:fadeUp .45s ease both;}
+.p1{animation-delay:.04s;}.p2{animation-delay:.09s;}.p3{animation-delay:.14s;}
+.p4{animation-delay:.19s;}.p5{animation-delay:.24s;}.p6{animation-delay:.29s;}
+
+/* ── RESPONSIVE ── */
+@media(max-width:640px){
+  .hero{padding:44px 20px 52px;}
+  .phase{grid-template-columns:1fr;}
+  .pside{flex-direction:row;padding:18px 18px;align-items:center;gap:14px;}
+  .principles{grid-template-columns:1fr;}
+  .notes4{grid-template-columns:1fr;}
+  .footer{padding:28px 20px;}
+}
+</style>
+</head>
+<body>
+
+<!-- ══ HERO ══ -->
+<div class="hero">
+  <div class="hero-top">
+    <span class="aap-badge">AAP Clinical Decision Support 2020</span>
+    <span class="source-badge">Pediatric Nutrition 8th Ed.</span>
+    <span class="source-badge">Asian American Adaptation</span>
+  </div>
+  <h1>Infant Feeding Guide<br><em>1 Month – 12 Months</em></h1>
+  <p class="hero-sub">
+    Hướng dẫn toàn diện về bú sữa và ăn dặm cho trẻ em gốc Á tại Hoa Kỳ.<br>
+    Nội dung được xây dựng trực tiếp từ <strong style="color:rgba(255,255,255,.65)">AAP Newborn and Infant Nutrition: Clinical Decision Support Chart (2020)</strong>, bổ sung điều chỉnh văn hóa châu Á – Mỹ.
+  </p>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num">6</div><div class="stat-lbl">Giai đoạn</div></div>
+    <div class="stat"><div class="stat-num">10</div><div class="stat-lbl">Nguyên tắc AAP</div></div>
+    <div class="stat"><div class="stat-num">400 IU</div><div class="stat-lbl">Vitamin D/ngày</div></div>
+    <div class="stat"><div class="stat-num">11 mg</div><div class="stat-lbl">Sắt 6–12 tháng</div></div>
+  </div>
+</div>
+
+<!-- ══ MAIN ══ -->
+<div class="wrap">
+
+  <!-- PHASES -->
+  <div class="sec-head"><div class="r"></div><span>Từng giai đoạn phát triển · Phases</span><div class="r"></div></div>
+  <div class="phases">
+
+    <!-- P1: 1–3 months -->
+    <div class="phase p1">
+      <div class="pside">
+        <div class="pnum">Phase 01</div>
+        <div class="page">1–3<br>Tháng</div>
+        <div class="ptag">Exclusive Milk</div>
+      </div>
+      <div class="pbody">
+        <h3>Hoàn toàn sữa mẹ hoặc sữa công thức &nbsp;·&nbsp; Exclusive Milk Feeding</h3>
+
+        <div class="row">
+          <span class="tag tg">Sữa mẹ</span>
+          <span class="rt">Bú theo nhu cầu <strong>8–12 lần/ngày</strong>. Không giới hạn thời gian mỗi cữ. Đây là giai đoạn thiết lập nguồn sữa — tần suất quyết định sản lượng.</span>
+        </div>
+        <div class="row">
+          <span class="tag tb">SCT</span>
+          <span class="rt">Sữa công thức tiêu chuẩn <strong>(iron-fortified, 10–12 mg/dL iron)</strong>. Lượng: <strong>~60–90 ml/cữ</strong> tháng 1, tăng dần đến <strong>90–120 ml/cữ</strong> tháng 2–3. Khoảng <strong>7–8 cữ/ngày</strong>.</span>
+        </div>
+        <hr class="d">
+        <div class="row">
+          <span class="tag tp">Vit D</span>
+          <span class="rt"><strong>Bắt đầu ngay trong những ngày đầu:</strong> AAP khuyến cáo bổ sung <strong>400 IU Vitamin D/ngày</strong> cho trẻ bú mẹ hoàn toàn. Trẻ châu Á có da sẫm màu và thường ít tiếp xúc ánh nắng — nguy cơ thiếu <em>cao hơn đáng kể</em>.</span>
+        </div>
+        <div class="row">
+          <span class="tag ta">Sắt</span>
+          <span class="rt">Trẻ đủ tháng bú mẹ: đủ sắt từ mẹ cho <strong>4 tháng đầu</strong>. Trẻ bú SCT: sắt đã có trong sữa công thức tiêu chuẩn. Trẻ sinh non: bổ sung <strong>2 mg/kg/ngày iron</strong> từ tháng 1 theo chỉ định bác sĩ.</span>
+        </div>
+        <div class="callout warn">
+          <div class="ctitle">⚠ Tuyệt đối không</div>
+          <p>Không cho uống nước, nước gạo, nước hoa quả, hay bất kỳ thức ăn nào ở giai đoạn này. Nước trước 6 tháng có thể gây loãng natri máu (hyponatremia) nguy hiểm.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- P2: 4 months -->
+    <div class="phase p2">
+      <div class="pside">
+        <div class="pnum">Phase 02</div>
+        <div class="page">Tháng 4</div>
+        <div class="ptag">Iron Watch</div>
+      </div>
+      <div class="pbody">
+        <h3>Vẫn hoàn toàn sữa — Bổ sung sắt nếu bú mẹ hoàn toàn</h3>
+
+        <div class="row">
+          <span class="tag tg">Sữa mẹ</span>
+          <span class="rt">Tiếp tục bú theo nhu cầu. WHO & AAP khuyến cáo bú mẹ hoàn toàn đến <strong>6 tháng</strong>. Không cần ăn dặm trừ khi có chỉ định lâm sàng.</span>
+        </div>
+        <div class="row">
+          <span class="tag ta">Iron AAP</span>
+          <span class="rt"><strong>Trẻ bú mẹ hoàn toàn từ 4 tháng:</strong> Sữa mẹ chứa rất ít sắt — AAP (2020) khuyến cáo bổ sung <strong>1 mg/kg/ngày oral iron</strong> bắt đầu từ 4 tháng tuổi cho đến khi trẻ ăn đủ thực phẩm giàu sắt.</span>
+        </div>
+        <div class="row">
+          <span class="tag tb">Dị ứng</span>
+          <span class="rt">Trẻ <strong>nguy cơ cao dị ứng đậu phộng</strong> (eczema nặng và/hoặc dị ứng trứng): AAP/LEAP Study khuyến cáo giới thiệu đậu phộng dạng an toàn cho trẻ <strong>sớm từ 4–6 tháng</strong> — thực hiện tại cơ sở y tế với đánh giá IgE và SPT trước.</span>
+        </div>
+        <hr class="d">
+        <div class="callout aap">
+          <div class="ctitle">📋 AAP 2020 — Iron Deficiency Prevention</div>
+          <ul>
+            <li><strong>Bú mẹ hoàn toàn &gt; 4 tháng không bổ sung sắt → nguy cơ thiếu sắt tăng dần.</strong></li>
+            <li>Trẻ bú mẹ một phần (&gt;50% cữ là sữa mẹ, không có thực phẩm giàu sắt) → cũng cần 1 mg/kg/ngày iron từ 4 tháng.</li>
+            <li>Trẻ dùng SCT: sắt đủ từ sữa công thức tiêu chuẩn, không cần bổ sung thêm.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- P3: 6 months -->
+    <div class="phase p3">
+      <div class="pside">
+        <div class="pnum">Phase 03</div>
+        <div class="page">Tháng 6</div>
+        <div class="ptag">First Foods</div>
+      </div>
+      <div class="pbody">
+        <h3>Bắt đầu ăn dặm &nbsp;·&nbsp; Complementary Feeding Begins</h3>
+
+        <div class="row">
+          <span class="tag tg">Sữa mẹ</span>
+          <span class="rt">Tiếp tục là nguồn dinh dưỡng chính. <strong>4–6 cữ/ngày</strong>. Ăn dặm bổ sung, KHÔNG thay thế sữa.</span>
+        </div>
+        <div class="row">
+          <span class="tag ta">Ăn dặm</span>
+          <span class="rt">Bắt đầu <strong>1 bữa/ngày</strong>, lượng nhỏ <strong>1–2 thìa cà phê</strong>. Tăng dần theo khả năng tiếp nhận. Dạng lỏng mịn (purée).</span>
+        </div>
+        <div class="row">
+          <span class="tag ta">Iron AAP</span>
+          <span class="rt">AAP ưu tiên thực phẩm đầu tiên là <strong>ngũ cốc tăng cường sắt</strong> và <strong>thịt xay nhuyễn</strong> — 2 servings/ngày (2 thìa canh/serving ngũ cốc, hoặc 1–2 oz thịt/ngày). Sắt và kẽm là vi chất <em>hạn chế nhất</em> ở trẻ bú mẹ sau 6 tháng.</span>
+        </div>
+        <hr class="d">
+        <div class="row" style="flex-direction:column;gap:8px;">
+          <span class="tag tg" style="align-self:flex-start">✓ Thực phẩm phù hợp — Asian-friendly</span>
+          <div class="chips">
+            <span class="chip cg">Cháo gạo trắng (congee)</span>
+            <span class="chip cg">Khoai lang nghiền</span>
+            <span class="chip cg">Bí đỏ hấp</span>
+            <span class="chip cg">Chuối chín</span>
+            <span class="chip cg">Bơ nghiền</span>
+            <span class="chip cg">Đậu lăng</span>
+            <span class="chip ca">Ngũ cốc tăng cường sắt</span>
+            <span class="chip ca">Thịt gà xay nhuyễn</span>
+          </div>
+        </div>
+        <div class="callout">
+          <div class="ctitle">🌏 Lưu ý văn hóa châu Á</div>
+          <ul>
+            <li>Cháo gạo (congee/jook) là thực phẩm truyền thống phù hợp nhưng <strong>giá trị sắt thấp</strong> — cần kết hợp thịt/đậu giàu sắt từ sớm.</li>
+            <li>Không thêm nước mắm, xì dầu, muối vào cháo trẻ.</li>
+            <li>Gạo trắng không phải "thực phẩm giàu sắt" — cần ngũ cốc tăng cường (fortified infant cereal) hoặc thịt.</li>
+          </ul>
+        </div>
+        <div class="callout aap" style="margin-top:8px;">
+          <div class="ctitle">📋 Dị ứng thực phẩm — AAP/LEAP 2020</div>
+          <ul>
+            <li>Không có bằng chứng rằng <strong>trì hoãn giới thiệu thực phẩm gây dị ứng sau 4–6 tháng</strong> giúp phòng ngừa dị ứng.</li>
+            <li>Trẻ nguy cơ trung bình: giới thiệu đậu phộng dạng purée/puffs <strong>khoảng 6 tháng</strong>.</li>
+            <li>Trẻ gốc châu Á: ưu tiên theo dõi khi giới thiệu tôm, cá biển, cua — dị ứng hải sản phổ biến hơn.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- P4: 7–9 months -->
+    <div class="phase p4">
+      <div class="pside">
+        <div class="pnum">Phase 04</div>
+        <div class="page">7–9<br>Tháng</div>
+        <div class="ptag">Variety & Texture</div>
+      </div>
+      <div class="pbody">
+        <h3>Đa dạng hóa — Tăng kết cấu &nbsp;·&nbsp; All Food Groups by 8 Months</h3>
+
+        <div class="row">
+          <span class="tag tg">Sữa mẹ</span>
+          <span class="rt"><strong>3–5 cữ/ngày</strong>. SCT: ~700–900 ml/ngày.</span>
+        </div>
+        <div class="row">
+          <span class="tag ta">Ăn dặm</span>
+          <span class="rt"><strong>2 bữa/ngày</strong>, mỗi bữa <strong>~½ chén (125 ml)</strong>. Chuyển từ purée mịn sang nghiền thô (mash). <strong>AAP: đến 7–8 tháng trẻ cần ăn từ tất cả các nhóm thực phẩm.</strong> Phải thử mỗi thực phẩm mới <strong>≥8 lần</strong> để trẻ chấp nhận.</span>
+        </div>
+        <div class="row">
+          <span class="tag tb">Sắt</span>
+          <span class="rt">Nhu cầu sắt <strong>6–12 tháng: 11 mg/ngày</strong> (DRI AAP 2020). Ưu tiên giới thiệu sớm thịt đỏ xay, rau xanh đậm giàu sắt.</span>
+        </div>
+        <hr class="d">
+        <div class="row" style="flex-direction:column;gap:8px;">
+          <span class="tag tg" style="align-self:flex-start">✓ Thực phẩm đa dạng</span>
+          <div class="chips">
+            <span class="chip cg">Thịt gà/lợn/bò xay</span>
+            <span class="chip cg">Lòng đỏ trứng</span>
+            <span class="chip cg">Cá trắng hấp (cod, tilapia)</span>
+            <span class="chip cg">Đậu phụ mềm</span>
+            <span class="chip cg">Rau bina/spinach</span>
+            <span class="chip cg">Edamame nghiền</span>
+            <span class="chip ca">Ngũ cốc tăng cường sắt</span>
+            <span class="chip ct">Bông cải xanh, cà rốt hấp</span>
+          </div>
+        </div>
+        <div class="callout warn">
+          <div class="ctitle">⚠ Vẫn tránh</div>
+          <p>Muối, đường, nước mắm, xì dầu thêm vào thức ăn. Thực phẩm tròn/cứng/dính gây nghẹt thở (nho nguyên, cà rốt sống, hot dogs, popcorn, kẹo cứng, raisins theo AAP 2020).</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- P5: 9 months -->
+    <div class="phase p5">
+      <div class="pside">
+        <div class="pnum">Phase 05</div>
+        <div class="page">Tháng 9</div>
+        <div class="ptag">Finger Foods</div>
+      </div>
+      <div class="pbody">
+        <h3>Finger Foods & Screening &nbsp;·&nbsp; Tầm soát thiếu máu lần 1</h3>
+
+        <div class="row">
+          <span class="tag tg">Vận động</span>
+          <span class="rt"><strong>AAP 2020:</strong> Từ 9 tháng, bắt đầu giới thiệu <strong>finger foods</strong> và <strong>open cup (cốc có nắp, không ống hút)</strong>. Trẻ tự cầm thức ăn phát triển kỹ năng vận động tinh và tự chủ ăn uống.</span>
+        </div>
+        <div class="row">
+          <span class="tag ta">Sắt Screen</span>
+          <span class="rt"><strong>AAP khuyến cáo tầm soát Hb lần đầu tại 9 tháng</strong> cho trẻ có yếu tố nguy cơ — bú mẹ hoàn toàn không bổ sung sắt, sinh non, chế độ ăn thiếu đa dạng. Trẻ gốc châu Á nên được tầm soát thường quy.</span>
+        </div>
+        <div class="row">
+          <span class="tag tb">Schedule</span>
+          <span class="rt">AAP 2020: Thiết lập <strong>lịch bữa ăn đều đặn</strong> — 5–6 lần/ngày (3 bữa chính + 2–3 bữa phụ), cách nhau <strong>2–3 giờ</strong>. Hạn chế "grazing" (ăn vặt liên tục).</span>
+        </div>
+        <hr class="d">
+        <div class="row" style="flex-direction:column;gap:8px;">
+          <span class="tag tg" style="align-self:flex-start">✓ Finger Foods an toàn</span>
+          <div class="chips">
+            <span class="chip cg">Chuối/xoài thái hạt lựu</span>
+            <span class="chip cg">Đậu phụ thái vuông</span>
+            <span class="chip cg">Mì udon mềm cắt ngắn</span>
+            <span class="chip cg">Cơm nát vo viên nhỏ</span>
+            <span class="chip cg">Rau củ hấp mềm bóp dẹt</span>
+            <span class="chip ca">Puffs/cereal puffs</span>
+          </div>
+        </div>
+        <div class="callout teal">
+          <div class="ctitle">📏 Kích thước an toàn</div>
+          <p>Thức ăn mềm đủ để bóp dẹt giữa ngón tay cái và trỏ. Chiều dài ~1.5–2 cm. Không dùng dạng tròn trơn. Không cho ngồi ăn một mình.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- P6: 10–12 months -->
+    <div class="phase p6">
+      <div class="pside">
+        <div class="pnum">Phase 06</div>
+        <div class="page">10–12<br>Tháng</div>
+        <div class="ptag">Family Table</div>
+      </div>
+      <div class="pbody">
+        <h3>Tiếp cận bữa ăn gia đình &nbsp;·&nbsp; Transitioning to Family Meals</h3>
+
+        <div class="row">
+          <span class="tag tg">Sữa mẹ</span>
+          <span class="rt">Tiếp tục bú mẹ / SCT <strong>3–4 cữ/ngày</strong>. Dùng open cup. <strong>Không dùng sữa bò nguyên chất trước 12 tháng tuổi</strong> — AAP 2020: sữa bò tươi gây mất máu ruột non độ thấp ở trẻ &lt;12 tháng.</span>
+        </div>
+        <div class="row">
+          <span class="tag ta">Ăn dặm</span>
+          <span class="rt"><strong>3 bữa chính + 1–2 bữa phụ/ngày</strong>. Khẩu phần <strong>¾–1 chén nhỏ</strong>. Kết cấu mềm thái nhỏ, dạng minced. Dùng thìa ngày càng nhiều.</span>
+        </div>
+        <div class="row">
+          <span class="tag tb">Sữa 12+ tháng</span>
+          <span class="rt"><strong>AAP 2020:</strong> Sau 12 tháng dùng <strong>whole milk</strong>. Tổng sữa 16–24 oz/ngày để đáp ứng calci. &gt;32 oz/ngày → nguy cơ thiếu sắt. Trẻ thừa cân hoặc tiền sử gia đình béo phì/dyslipidemia → có thể dùng sữa reduced-fat.</span>
+        </div>
+        <hr class="d">
+        <div class="row" style="flex-direction:column;gap:8px;">
+          <span class="tag tg" style="align-self:flex-start">✓ Thực phẩm đa dạng</span>
+          <div class="chips">
+            <span class="chip cg">Cơm nát / cháo đặc</span>
+            <span class="chip cg">Trứng cả lòng</span>
+            <span class="chip cg">Thịt cá thái nhỏ</span>
+            <span class="chip cg">Đậu phụ mềm</span>
+            <span class="chip cg">Mì soba/udon mềm</span>
+            <span class="chip ct">Rau củ nấu mềm</span>
+            <span class="chip ct">Phô mai mềm (ít muối)</span>
+            <span class="chip ca">Bánh gạo mềm</span>
+          </div>
+        </div>
+        <div class="callout">
+          <div class="ctitle">🍜 Chuẩn bị đồ ăn châu Á an toàn</div>
+          <ul>
+            <li><strong>Phở/bún/mì:</strong> sợi cắt ngắn, nước dùng tự nấu không muối, không thêm nước mắm riêng cho trẻ.</li>
+            <li><strong>Bánh bao/dim sum:</strong> nhân thịt phù hợp nếu không quá mặn, vỏ bánh mềm an toàn.</li>
+            <li><strong>Cháo gia đình:</strong> vớt phần trẻ ra trước khi nêm gia vị.</li>
+            <li><strong>Không cho trẻ ăn đồ người lớn đã nêm</strong> — thường chứa >400 mg natri/phần.</li>
+          </ul>
+        </div>
+        <div class="callout aap" style="margin-top:8px;">
+          <div class="ctitle">📋 Screening lúc 12 tháng — AAP 2020</div>
+          <ul>
+            <li><strong>Universal Hb screening</strong> tại 12 tháng cho TẤT CẢ trẻ + đánh giá yếu tố nguy cơ ID/IDA.</li>
+            <li>Nếu Hb &lt;11.0 g/dL → đánh giá thêm (SF, CRP, CHr).</li>
+            <li>Thiếu máu nhẹ (Hb 10–11): thử iron replacement → nếu tăng ≥1 g/dL sau 1 tháng → xác nhận IDA.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /phases -->
+
+  <!-- SUMMARY TABLE -->
+  <div class="sec-head"><div class="r"></div><span>Bảng tóm tắt nhanh · Quick Reference</span><div class="r"></div></div>
+
+  <div class="nt-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Giai đoạn</th>
+          <th>Sữa / Feeding</th>
+          <th>Bữa ăn dặm</th>
+          <th>Khẩu phần</th>
+          <th>Kết cấu</th>
+          <th>Vi chất cần chú ý</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="dot" style="background:#2A6B4A;"></span>1–3 tháng</td>
+          <td>8–12x sữa mẹ<br><small style="color:#7A7F74;">hoặc 60–120 ml/cữ SCT</small></td>
+          <td>Không</td><td>—</td><td>—</td>
+          <td>Vit D 400 IU/ngày ngay từ đầu</td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:#204878;"></span>Tháng 4</td>
+          <td>6–8 cữ/ngày</td>
+          <td>Không (trừ chỉ định)</td><td>—</td><td>—</td>
+          <td>Iron 1 mg/kg/ngày (bú mẹ hoàn toàn)</td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:#8A6520;"></span>Tháng 6</td>
+          <td>4–6 cữ/ngày</td>
+          <td>1 bữa/ngày</td>
+          <td>1–2 thìa cà phê</td>
+          <td>Purée mịn</td>
+          <td>Ngũ cốc/thịt tăng cường sắt đầu tiên</td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:#8A3020;"></span>7–9 tháng</td>
+          <td>3–5 cữ / ~700–900 ml SCT</td>
+          <td>2 bữa/ngày</td>
+          <td>½ chén (~125 ml)</td>
+          <td>Mash, nghiền thô</td>
+          <td>Sắt 11 mg/ngày; Hb screen tháng 9</td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:#5A2878;"></span>Tháng 9</td>
+          <td>3–4 cữ/ngày</td>
+          <td>2–3 bữa/ngày</td>
+          <td>½ – ¾ chén</td>
+          <td>Minced, finger foods</td>
+          <td>Open cup, tự ăn; tầm soát Hb</td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:#1A5A60;"></span>10–12 tháng</td>
+          <td>3–4 cữ/ngày</td>
+          <td>3 bữa + 1–2 phụ</td>
+          <td>¾–1 chén</td>
+          <td>Mềm thái nhỏ, family table</td>
+          <td>Hb universal screen tháng 12</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- DRI TABLE -->
+  <div class="sec-head"><div class="r"></div><span>Nhu cầu vi chất theo AAP DRI 2020 · Key Micronutrients</span><div class="r"></div></div>
+
+  <div class="dri-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Vi chất</th>
+          <th>0–6 tháng (AI)</th>
+          <th>7–12 tháng</th>
+          <th>Lý do cần chú ý (trẻ châu Á tại Mỹ)</th>
+          <th>UL 0–6 tháng</th>
+          <th>UL 7–12 tháng</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Vitamin D</td>
+          <td style="color:#204878;font-weight:700;">400 IU/ngày*</td>
+          <td style="color:#204878;font-weight:700;">400 IU/ngày*</td>
+          <td>Da sẫm màu + ít nắng tại Mỹ → thiếu hụt phổ biến. Bổ sung ngay từ những ngày đầu đời nếu bú mẹ hoàn toàn.</td>
+          <td>1000 IU</td>
+          <td>1500 IU</td>
+        </tr>
+        <tr>
+          <td>Sắt (Iron)</td>
+          <td>0.27 mg* (đủ từ mẹ)</td>
+          <td style="color:#8A3020;font-weight:700;">11 mg/ngày (RDA)</td>
+          <td>Nguy cơ IDA cao sau 6 tháng ở trẻ bú mẹ. Thực phẩm truyền thống châu Á (cháo gạo, rau) có hàm lượng sắt thấp. Tầm soát Hb tháng 9 và 12.</td>
+          <td>40 mg</td>
+          <td>40 mg</td>
+        </tr>
+        <tr>
+          <td>Kẽm (Zinc)</td>
+          <td>2 mg*</td>
+          <td>3 mg (RDA)</td>
+          <td>Hạn chế ở trẻ bú mẹ sau 6 tháng. Thịt, ngũ cốc tăng cường, đậu là nguồn tốt.</td>
+          <td>4 mg</td>
+          <td>5 mg</td>
+        </tr>
+        <tr>
+          <td>Vitamin A</td>
+          <td>400 µg* (1320 IU)</td>
+          <td>500 µg* (1650 IU)</td>
+          <td>Có trong gan, trứng, rau củ màu cam — thực phẩm quen thuộc châu Á.</td>
+          <td>600 µg</td>
+          <td>600 µg</td>
+        </tr>
+        <tr>
+          <td>Calcium</td>
+          <td>200 mg*</td>
+          <td>260 mg*</td>
+          <td>Đủ từ sữa mẹ/SCT trong năm đầu. Sau 12 tháng: whole milk 16–24 oz/ngày.</td>
+          <td>1000 mg</td>
+          <td>1500 mg</td>
+        </tr>
+        <tr>
+          <td>Vitamin K</td>
+          <td>2.0 µg*</td>
+          <td>2.5 µg*</td>
+          <td>Tiêm Vit K 1 mg IM ngay sau sinh (bắt buộc). Bú mẹ hoàn toàn có nguy cơ thiếu.</td>
+          <td>ND</td>
+          <td>ND</td>
+        </tr>
+        <tr>
+          <td>Iốt (Iodine)</td>
+          <td>110 µg*</td>
+          <td>130 µg*</td>
+          <td>Muối iốt phổ biến tại Mỹ. Cẩn thận nếu mẹ dùng chế độ ăn hạn chế muối.</td>
+          <td>ND</td>
+          <td>ND</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr><td colspan="6">* AI = Adequate Intake; RDA = Recommended Dietary Allowance; UL = Tolerable Upper Intake Level; ND = Not Determinable. Nguồn: AAP Newborn and Infant Nutrition Clinical Decision Support Chart, 2020 (Pediatric Nutrition 8th Ed.)</td></tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <!-- 10 PRINCIPLES -->
+  <div class="sec-head"><div class="r"></div><span>10 Nguyên tắc ăn dặm — AAP 2020 · How to Guide Complementary Feeding</span><div class="r"></div></div>
+
+  <div class="principles">
+    <div class="principle">
+      <div class="p-num g">1</div>
+      <div>
+        <div class="p-title">Ưu tiên thực phẩm giàu sắt và kẽm đầu tiên</div>
+        <div class="p-text">Ngũ cốc tăng cường sắt và thịt xay nhuyễn là thức ăn đầu tiên lý tưởng. ~2 servings/ngày (2 tbsp ngũ cốc/serving hoặc 1–2 oz thịt/ngày).</div>
+      </div>
+    </div>
+    <div class="principle">
+      <div class="p-num b">2</div>
+      <div>
+        <div class="p-title">Giới thiệu từng loại mới, từng lần một</div>
+        <div class="p-text">Mỗi thực phẩm mới cần theo dõi vài ngày trước khi thêm loại tiếp theo. Thực phẩm gây dị ứng thường gặp: sữa bò, trứng, đậu nành, đậu phộng, cá, hải sản, lúa mì.</div>
+      </div>
+    </div>
+    <div class="principle">
+      <div class="p-num a">3</div>
+      <div>
+        <div class="p-title">Đa dạng hóa — đủ tất cả nhóm thực phẩm</div>
+        <div class="p-text">Đến 7–8 tháng, trẻ cần ăn từ tất cả các nhóm. Cần thử ≥8 lần mỗi thực phẩm mới để trẻ chấp nhận hương vị và kết cấu.</div>
+      </div>
+    </div>
+    <div class="principle">
+      <div class="p-num r">4</div>
+      <div>
+        <div class="p-title">Không dùng sữa bò và "sữa thực vật" thay thế</div>
+        <div class="p-text">Sữa bò tươi, sữa đậu nành, sữa gạo, sữa hạnh nhân KHÔNG được dùng thay sữa mẹ/SCT trước 12 tháng — thiếu dinh dưỡng, có phytate ức chế hấp thu sắt/kẽm/calci.</div>
+      </div>
+    </div>
+    <div class="principle">
+      <div class="p-num p">5</div>
+      <div>
+        <div class="p-title">Sữa bò toàn phần sau 12 tháng</div>
+        <div class="p-text">16–24 oz whole milk/ngày sau 12 tháng. Không vượt 32 oz/ngày — dễ gây thiếu sắt. Giảm béo nếu trẻ thừa cân hoặc tiền sử gia đình có bệnh tim mạch/béo phì.</div>
+      </div>
+    </div>
+    <div class="principle">
+      <div class="p-num t">6</div>
+      <div>
+        <div class="p-title">Nước hoa quả: hạn chế tối đa</div>
+        <div class="p-text">Không cho uống trước 6 tháng. Tốt nhất tránh hoàn toàn đến 12 tháng. Sau 1 tuổi: tối đa 4 oz 100% juice/ngày. Không dùng juice drinks có đường bổ sung.</div>
+      </div>
+    </div>
+    <div class="principle">
+      <div class="p-num g">7</div>
+      <div>
+        <div class="p-title">Chuẩn bị thức ăn lành mạnh và an toàn</div>
+        <div class="p-text">Không thêm muối, đường. Kết cấu phù hợp kỹ năng miệng. Purée đặc tăng mật độ calo. Tránh thức ăn nguy cơ nghẹt thở. Kiểm tra nhiệt độ khi dùng lò vi sóng.</div>
+      </div>
+    </div>
+    <div class="principle">
+      <div class="p-num b">8</div>
+      <div>
+        <div class="p-title">Cho trẻ tham gia quá trình ăn</div>
+        <div class="p-text">Từ 9 tháng: finger foods và open cup. Kỹ năng dùng thìa phát triển dần sau 12 tháng. Khuyến khích tự ăn — tốt cho phát triển vận động tinh và kỹ năng tự chủ.</div>
+      </div>
+    </div>
+    <div class="principle">
+      <div class="p-num a">9</div>
+      <div>
+        <div class="p-title">Responsive feeding — lịch bữa ăn có cấu trúc</div>
+        <div class="p-text">5–6 lần/ngày (3 bữa + 2–3 phụ), cách 2–3 giờ. Không ép ăn. Bữa ăn 15–20 phút. Hạn chế màn hình trong bữa ăn. Không dùng thức ăn như phần thưởng/hình phạt.</div>
+      </div>
+    </div>
+    <div class="principle">
+      <div class="p-num p">10</div>
+      <div>
+        <div class="p-title">Theo dõi tăng trưởng — không chạy theo con số calo</div>
+        <div class="p-text">Dùng biểu đồ tăng trưởng WHO/CDC làm thước đo. Không giao mục tiêu calo cho phụ huynh — dễ gây ép ăn. Tập trung chất lượng bữa ăn và môi trường ăn uống.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NOTES -->
+  <div class="sec-head"><div class="r"></div><span>Lưu ý & Cảnh báo quan trọng · Key Safety Notes</span><div class="r"></div></div>
+
+  <div class="notes4">
+    <div class="note nr">
+      <div class="note-head">⛔ Tuyệt đối tránh dưới 12 tháng</div>
+      <ul>
+        <li>Mật ong — ngộ độc botulinum乳 (Clostridium botulinum)</li>
+        <li>Sữa bò / sữa thực vật (gạo, đậu nành, hạnh nhân) thay sữa chính</li>
+        <li>Nước trắng trước 6 tháng (hyponatremia)</li>
+        <li>Muối & đường thêm vào thức ăn</li>
+        <li>Nước mắm, xì dầu, nước tương — quá mặn</li>
+        <li>Nước hoa quả trước 12 tháng</li>
+        <li>Thực phẩm cứng/tròn/dính: nho nguyên, cà rốt sống, hot dogs, popcorn, kẹo, raisins, marshmallow</li>
+        <li>Cá ngừ/cá kiếm chứa nhiều thủy ngân</li>
+      </ul>
+    </div>
+
+    <div class="note ng">
+      <div class="note-head">✅ Supplementation cần thiết (AAP 2020)</div>
+      <ul>
+        <li><strong>Vitamin D 400 IU/ngày</strong> — bắt đầu ngay những ngày đầu nếu bú mẹ hoàn toàn, đến khi trẻ uống ≥1 lít/ngày SCT tăng cường Vit D</li>
+        <li><strong>Iron 1 mg/kg/ngày</strong> — từ 4 tháng cho trẻ bú mẹ hoàn toàn, đến khi đủ thực phẩm giàu sắt</li>
+        <li><strong>Vitamin K 1 mg IM</strong> — ngay sau sinh (bắt buộc)</li>
+        <li>Trẻ sinh non &lt;1000g: Vit D 200–400 IU/ngày, Iron 2 mg/kg/ngày từ tháng 1</li>
+        <li>Trẻ gốc châu Á da sẫm: cần ưu tiên bổ sung Vit D và kiểm tra định kỳ</li>
+      </ul>
+    </div>
+
+    <div class="note nb">
+      <div class="note-head">🔬 Tầm soát định kỳ (AAP 2020)</div>
+      <ul>
+        <li><strong>Hb tháng 4:</strong> đánh giá nguy cơ thiếu sắt ở trẻ bú mẹ hoàn toàn</li>
+        <li><strong>Hb tháng 9:</strong> screening với yếu tố nguy cơ</li>
+        <li><strong>Hb universal tháng 12:</strong> tất cả trẻ + đánh giá yếu tố nguy cơ ID/IDA</li>
+        <li>Hb &lt;11.0 g/dL: xét nghiệm thêm SF, CRP, CHr</li>
+        <li><strong>25-OH-D</strong> nếu trẻ có yếu tố nguy cơ thiếu Vit D (da sẫm, ít nắng, bú mẹ hoàn toàn không bổ sung)</li>
+        <li>Mục tiêu serum 25-OH-D: <strong>≥50 nmol/L (20 ng/mL)</strong></li>
+      </ul>
+    </div>
+
+    <div class="note na">
+      <div class="note-head">🌏 Đặc thù trẻ gốc Á tại Mỹ</div>
+      <ul>
+        <li>Nguy cơ thiếu <strong>Vit D cao hơn</strong> — da sẫm, ít nắng, văn hóa tránh nắng</li>
+        <li>Nguy cơ thiếu <strong>sắt sau 6 tháng</strong> nếu chế độ ăn thiên về cháo/rau</li>
+        <li><strong>Dị ứng hải sản</strong> (tôm, cua, cá biển) phổ biến hơn — giới thiệu từng loại riêng biệt</li>
+        <li>Đậu phộng: giới thiệu sớm (LEAP Study) giảm dị ứng đến 86%</li>
+        <li>Thực phẩm truyền thống châu Á hoàn toàn có thể dùng nếu điều chỉnh đúng độ tuổi</li>
+        <li>Không nêm gia vị riêng cho trẻ từ nồi chung của gia đình</li>
+      </ul>
+    </div>
+
+    <div class="note np">
+      <div class="note-head">📋 Khi nào cần gặp bác sĩ ngay</div>
+      <ul>
+        <li>Trẻ từ chối ăn hoàn toàn sau 2–3 tuần thử ăn dặm</li>
+        <li>Phát ban, nôn, tiêu chảy sau ăn thực phẩm mới</li>
+        <li>Khó nuốt, hay sặc, thở rít khi ăn</li>
+        <li>Không tăng cân theo biểu đồ tăng trưởng</li>
+        <li>Thiếu máu, da vàng, mệt mỏi bất thường</li>
+        <li>Hb &lt;11.0 g/dL tại tháng 12</li>
+        <li>Chưa có dấu hiệu sẵn sàng ăn dặm sau 6 tháng</li>
+      </ul>
+    </div>
+
+    <div class="note nt">
+      <div class="note-head">🍼 Bảo quản sữa mẹ (AAP/CDC 2020)</div>
+      <ul>
+        <li><strong>Nhiệt độ phòng (≤25°C):</strong> tối đa 4 giờ</li>
+        <li><strong>Tủ lạnh (4°C):</strong> tối đa 4 ngày</li>
+        <li><strong>Ngăn đông (–18°C):</strong> tốt nhất trong 6 tháng, chấp nhận đến 12 tháng</li>
+        <li><strong>Đã rã đông:</strong> dùng trong 24 giờ, không đông lại</li>
+        <li><strong>Sữa thừa sau bữa bú:</strong> dùng trong 2 giờ</li>
+        <li>Không dùng lò vi sóng hâm sữa — phân bố nhiệt không đều</li>
+      </ul>
+    </div>
+  </div>
+
+</div><!-- /wrap -->
+
+<!-- ══ FOOTER ══ -->
+<div class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">Infant Feeding Guide · Asian American · 1–12 Months</div>
+      <div class="footer-year">AAP 2020 · Compiled 2026</div>
+    </div>
+    <div class="footer-refs">
+      <strong>Nguồn chính:</strong> AAP Committee on Nutrition. <em>Newborn and Infant Nutrition: A Clinical Decision Support Chart.</em> American Academy of Pediatrics, 2020 (ISBN 978-1-61002-428-0) — dựa trên <em>Pediatric Nutrition 8th Edition</em> (Kleinman &amp; Greer, eds.) · 
+      <strong>Breastfeeding:</strong> AAP Section on Breastfeeding, 2022 ·
+      <strong>Iron:</strong> Baker RD, Greer FR; AAP Committee on Nutrition. <em>Pediatrics.</em> 2010;126(5):1040–1050 ·
+      <strong>Vitamin D:</strong> Wagner CL, Greer FR; AAP. <em>Pediatrics.</em> 2008;122(5):1142–1152 ·
+      <strong>Allergy/Peanut:</strong> Greer FR et al; AAP. <em>Pediatrics.</em> 2019;143(4):e20190281 · LEAP Study ·
+      <strong>Breast Milk Storage:</strong> CDC, 2019.<br><br>
+      Tài liệu mang tính giáo dục — không thay thế tư vấn bác sĩ nhi khoa. Please consult your child's pediatrician for individualized guidance.
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
